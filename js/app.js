@@ -1087,7 +1087,7 @@
         <h2 class="sec-title" id="h-${atual.id}"><span class="sec-n">${idx + 1}</span>${esc(atual.titulo)} ${helpBtn(atual.ajuda)}</h2>
         ${corpo}
         ${rodape}
-        ${idx > 0 ? `<button type="button" class="btn ghost block prev-aba" data-act="aba-ant">${ic('left')}<span>Voltar para ${esc(lista[idx - 1].rotulo)}</span></button>` : ''}
+        ${idx > 0 && et.voltarAba !== false ? `<button type="button" class="btn ghost block prev-aba" data-act="aba-ant">${ic('left')}<span>Voltar para ${esc(lista[idx - 1].rotulo)}</span></button>` : ''}
       </section>`;
   }
   function abasEtapa(e, et) {

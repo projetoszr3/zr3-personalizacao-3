@@ -861,7 +861,7 @@
         descontoAVistaPct: 5,
         parcelasMax: 12,
         parcelaMinima: 100,
-        texto: 'À vista: 5% de desconto sobre o total, sem reajuste mensal do CUB. Parcelado: em até 12x ou até a entrega das chaves, o que vier primeiro (parcela mínima de R$ 100,00), com reajuste mensal do CUB em cada parcela; é possível antecipar parcelas. Outras modalidades, como entrada com mensais ou mensais com balões, podem ser avaliadas.'
+        texto: 'À vista: 5% de desconto sobre o total, sem reajuste mensal do CUB. Parcelado: em até 12x ou até a entrega das chaves (verifique o valor mínimo de cada parcela com a equipe da ZR3), com reajuste mensal do CUB em cada parcela; é possível antecipar parcelas. Outras modalidades, como entrada com mensais ou mensais com balões, podem ser avaliadas.'
       },
 
       protocolos: {
@@ -887,7 +887,7 @@
         { id: 'persianas', titulo: 'Persianas', curto: 'Persianas', icone: 'persiana', intro: 'Escolha, para cada ambiente, se deseja a persiana automatizada.', abas: 'sequencial', abasAmbientes: true, secoes: [PERSIANAS] },
         { id: 'vasos', titulo: 'Vasos sanitários', curto: 'Vasos', icone: 'vaso', intro: 'Escolha o modelo de cada banheiro da sua unidade.', video: { arquivo: 'assets/video/video-vasos.mp4', capa: 'assets/video/video-vasos.jpg', titulo: 'Vasos sanitários', inicio: 0 }, abas: 'sequencial', abaUnidade: 'banheiro', secoes: [VASO_SUITE, VASO_SOCIAL] },
         { id: 'acabamentos', titulo: 'Acabamento de interruptores e tomadas', curto: 'Acabamentos', icone: 'interruptor', intro: 'Escolha o modelo de espelho dos interruptores e tomadas.', secoes: [ESPELHOS] },
-        { id: 'automacao', titulo: 'Automação residencial', curto: 'Automação', icone: 'automacao', intro: 'Controle luzes, persianas, fechadura e aparelhos pelo celular, por voz ou por cenas programadas. Monte a automação conforme a sua rotina, do básico ao completo. Cada item mostra o que está incluído e o que é necessário para funcionar.', videoSoIntro: true, video: { arquivo: 'assets/video/video-automacao.mp4', capa: 'assets/video/video-automacao.jpg', titulo: 'Automação residencial', inicio: 0 }, abas: 'sequencial',
+        { id: 'automacao', voltarAba: false, titulo: 'Automação residencial', curto: 'Automação', icone: 'automacao', intro: 'Controle luzes, persianas, fechadura e aparelhos pelo celular, por voz ou por cenas programadas. Monte a automação conforme a sua rotina, do básico ao completo. Cada item mostra o que está incluído e o que é necessário para funcionar.', videoSoIntro: true, video: { arquivo: 'assets/video/video-automacao.mp4', capa: 'assets/video/video-automacao.jpg', titulo: 'Automação residencial', inicio: 0 }, abas: 'sequencial',
 
           servicos: {
             titulo: 'O que está incluído em cada serviço de automação',
@@ -968,7 +968,7 @@
 
   window.ZR3_CONFIG = {
 
-    versao: '1.6.3',
+    versao: '1.6.4',
     empresa: {
       nome: 'ZR3 Empreendimentos',
       endereco: 'Rua José de Alencar, 36 – América, Joinville/SC',
