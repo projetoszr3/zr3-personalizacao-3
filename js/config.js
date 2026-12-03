@@ -805,7 +805,9 @@
     consulta: { titulo: 'Sob consulta', texto: 'O valor depende de uma definição da ZR3: por exemplo, quando você pediu para a equipe escolher o modelo, pediu ajuda para quantificar ou ainda falta confirmar uma informação da sua unidade. Sua escolha fica registrada e a ZR3 informa o valor na revisão do orçamento, antes da sua aprovação.' }
   };
 
-  const PLANTA_COMPACTA = ['exaustor', 'vaso-social', 'persianas', 'churrasqueira-removida', 'banheiro-removido'];
+  // Lofts e finais 02/07: sem quartos com porta, sem churrasqueira e com um só banheiro.
+  // A aba "Etapas anteriores" some inteira para eles (a integração da sacada já não é perguntada, pois o fechamento é incluso).
+  const PLANTA_COMPACTA = ['exaustor', 'vaso-social', 'persianas', 'churrasqueira-removida', 'banheiro-removido', 'contrapiso'];
 
   const EMPREENDIMENTOS = [
     {
@@ -968,7 +970,7 @@
 
   window.ZR3_CONFIG = {
 
-    versao: '1.6.4',
+    versao: '1.6.5',
     empresa: {
       nome: 'ZR3 Empreendimentos',
       endereco: 'Rua José de Alencar, 36 – América, Joinville/SC',
